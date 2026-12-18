@@ -1,6 +1,6 @@
 cask "voiceinput" do
-  version "0.93.0"
-  sha256 "4990e9da87e5bf5414265bba530a2841c4a2ffce15ff8b7e392bcba7228aa5ea"
+  version "0.93.1"
+  sha256 "017d41bb6c2863e7eb041b3b6a5d9de0a681fdf3201c8933937e0291ea95d0db"
 
   url "https://dl.voiceinput.app/VoiceInput_v#{version}.dmg"
   name "VoiceInput"
